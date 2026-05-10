@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ALQUILER-PASTORAL/ALQUILER-PASTORAL.vcxproj" Id="e9e4cb98-a254-453c-bb99-74e6fc4bd0fc" />
+</Solution>
