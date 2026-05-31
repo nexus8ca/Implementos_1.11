@@ -130,6 +130,8 @@
     <ClInclude Include="Articulo.h" />
     <ClInclude Include="Balon.h" />
     <ClInclude Include="EstudianteUPS.h" />
+    <ClInclude Include="HistorialPrestamos.h" />
+    <ClInclude Include="Inventario.h" />
     <ClInclude Include="JuegoMesa.h" />
     <ClInclude Include="Prenda.h" />
     <ClInclude Include="Prestamo.h" />
@@ -138,6 +140,8 @@
     <ClCompile Include="Articulo.cpp" />
     <ClCompile Include="Balon.cpp" />
     <ClCompile Include="EstudianteUPS.cpp" />
+    <ClCompile Include="HistorialPrestamos.cpp" />
+    <ClCompile Include="Inventario.cpp" />
     <ClCompile Include="JuegoMesa.cpp" />
     <ClCompile Include="Main.cpp" />
     <ClCompile Include="Prenda.cpp" />
